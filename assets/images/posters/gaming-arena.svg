@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1200" fill="none">
+  <defs>
+    <radialGradient id="arenaGlow" cx="50%" cy="50%" r="58%">
+      <stop offset="0%" stop-color="#F02D32" stop-opacity="0.82"/>
+      <stop offset="40%" stop-color="#B5121B" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#050505" stop-opacity="1"/>
+    </radialGradient>
+  </defs>
+  <rect width="900" height="1200" fill="#050505"/>
+  <rect width="900" height="1200" fill="url(#arenaGlow)"/>
+  <line x1="450" y1="540" x2="-400" y2="1200" stroke="#F02D32" stroke-opacity="0.28" stroke-width="1.5"/>
+  <line x1="450" y1="540" x2="-310" y2="1200" stroke="#F02D32" stroke-opacity="0.28" stroke-width="1.5"/>
+  <line x1="450" y1="540" x2="-220" y2="1200" stroke="#F02D32" stroke-opacity="0.28" stroke-width="1.5"/>
+  <line x1="450" y1="540" x2="-130" y2="1200" stroke="#F02D32" stroke-opacity="0.28" stroke-width="1.5"/>
+  <line x1="450" y1="540" x2="-40" y2="1200" stroke="#F02D32" stroke-opacity="0.28" stroke-width="1.5"/>
+  <line x1="450" y1="540" x2="50" y2="1200" stroke="#F02D32" stroke-opacity="0.28" stroke-width="1.5"/>
+  <line x1="450" y1="540" x2="140" y2="1200" stroke="#F02D32" stroke-opacity="0.28" stroke-width="1.5"/>
+  <line x1="450" y1="540" x2="230" y2="1200" stroke="#F02D32" stroke-opacity="0.28" stroke-width="1.5"/>
+  <line x1="450" y1="540" x2="320" y2="1200" stroke="#F02D32" stroke-opacity="0.28" stroke-width="1.5"/>
+  <line x1="450" y1="540" x2="410" y2="1200" stroke="#F02D32" stroke-opacity="0.28" stroke-width="1.5"/>
+  <line x1="450" y1="540" x2="500" y2="1200" stroke="#F02D32" stroke-opacity="0.28" stroke-width="1.5"/>
+  <line x1="450" y1="540" x2="590" y2="1200" stroke="#F02D32" stroke-opacity="0.28" stroke-width="1.5"/>
+  <line x1="450" y1="540" x2="680" y2="1200" stroke="#F02D32" stroke-opacity="0.28" stroke-width="1.5"/>
+  <line x1="450" y1="540" x2="770" y2="1200" stroke="#F02D32" stroke-opacity="0.28" stroke-width="1.5"/>
+  <line x1="450" y1="540" x2="860" y2="1200" stroke="#F02D32" stroke-opacity="0.28" stroke-width="1.5"/>
+  <line x1="450" y1="540" x2="950" y2="1200" stroke="#F02D32" stroke-opacity="0.28" stroke-width="1.5"/>
+  <line x1="450" y1="540" x2="1040" y2="1200" stroke="#F02D32" stroke-opacity="0.28" stroke-width="1.5"/>
+  <line x1="450" y1="540" x2="1130" y2="1200" stroke="#F02D32" stroke-opacity="0.28" stroke-width="1.5"/>
+  <line x1="450" y1="540" x2="1220" y2="1200" stroke="#F02D32" stroke-opacity="0.28" stroke-width="1.5"/>
+  <line x1="450" y1="540" x2="1310" y2="1200" stroke="#F02D32" stroke-opacity="0.28" stroke-width="1.5"/>
+  <line x1="0" y1="620" x2="900" y2="620" stroke="#C6C6C6" stroke-opacity="0.16" stroke-width="1"/>
+  <line x1="0" y1="680" x2="900" y2="680" stroke="#C6C6C6" stroke-opacity="0.16" stroke-width="1"/>
+  <line x1="0" y1="760" x2="900" y2="760" stroke="#C6C6C6" stroke-opacity="0.16" stroke-width="1"/>
+  <line x1="0" y1="860" x2="900" y2="860" stroke="#C6C6C6" stroke-opacity="0.16" stroke-width="1"/>
+  <line x1="0" y1="990" x2="900" y2="990" stroke="#C6C6C6" stroke-opacity="0.16" stroke-width="1"/>
+  <line x1="0" y1="1140" x2="900" y2="1140" stroke="#C6C6C6" stroke-opacity="0.16" stroke-width="1"/>
+  <polygon points="40,1200 120,180 230,240 280,1200" fill="#141416" stroke="#F02D32" stroke-opacity="0.5"/>
+  <polygon points="860,1200 780,180 670,240 620,1200" fill="#141416" stroke="#F02D32" stroke-opacity="0.5"/>
+  <circle cx="450" cy="480" r="190" stroke="#F02D32" stroke-width="3" stroke-opacity="0.75"/>
+  <circle cx="450" cy="480" r="140" stroke="#F5F5F5" stroke-width="1.5" stroke-opacity="0.45" stroke-dasharray="24 12"/>
+  <path d="M450 250V310M450 650V710M220 480H280M620 480H680" stroke="#F02D32" stroke-width="3"/>
+</svg>

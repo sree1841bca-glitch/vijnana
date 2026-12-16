@@ -1,0 +1,867 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VIJÑANA 26 – DOOMSDAY | Department of Computer Science, KBSGC Thalassery</title>
+  <meta name="description" content="VIJÑANA 26 – DOOMSDAY: The End Is Just The Beginning. Annual technical fest organised by the Department of Computer Science, Kodiyeri Balakrishnan Smaraka Government College, Thalassery, Kerala." />
+  <meta name="keywords" content="Vijnana 26, Vijnana 2026, Doomsday, Tech Fest, Thalassery, Kerala, KBSGC, Kodiyeri Balakrishnan Smaraka Government College, Department of Computer Science" />
+  <meta name="theme-color" content="#050505" />
+
+  <!-- Open Graph / Social Preview -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="VIJÑANA 26 – DOOMSDAY | THE END IS JUST THE BEGINNING." />
+  <meta property="og:description" content="Annual technical fest organised by the Department of Computer Science, Kodiyeri Balakrishnan Smaraka Government College, Thalassery, Kerala." />
+  <meta property="og:image" content="assets/images/og-preview.svg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="VIJÑANA 26 – DOOMSDAY" />
+  <meta name="twitter:description" content="THE END IS JUST THE BEGINNING. Annual Tech Fest by Dept. of Computer Science, KBSGC Thalassery." />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg" />
+
+  <!-- Typography: Google Fonts + Local Asset Manifest -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Bebas+Neue&family=Inter:wght@300;400;500;600;700&family=Oswald:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" />
+  <link rel="stylesheet" href="assets/fonts/fonts.css" />
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+
+  <script>
+    document.documentElement.classList.remove('no-js');
+    document.documentElement.classList.add('js-enabled');
+  </script>
+</head>
+<body>
+  <!-- Skip to content link for keyboard accessibility -->
+  <a class="skip-to-content" href="#home">Skip to main content</a>
+
+  <!-- Film Grain & Scanline Atmospheric Overlays -->
+  <div class="film-grain" aria-hidden="true"></div>
+  <div class="vignette-overlay" aria-hidden="true"></div>
+
+  <!-- =========================================================
+       CINEMATIC INTRO SEQUENCE (Short, Skippable, Accessible)
+       ========================================================= -->
+  <div id="intro-sequence" class="intro-sequence" role="dialog" aria-modal="true" aria-label="Vijñana 26 cinematic opening sequence">
+    <div class="intro-pulse" aria-hidden="true"></div>
+    <div class="intro-glitch-bars" aria-hidden="true"></div>
+
+    <div class="intro-stage">
+      <p class="intro-system-msg" id="intro-system-msg">
+        <span class="status-dot" aria-hidden="true"></span>
+        REALITY BREACH DETECTED.
+      </p>
+
+      <div class="intro-title-lockup" id="intro-title-lockup" aria-hidden="true">
+        <span class="intro-kicker">DEPT. OF COMPUTER SCIENCE // KBSGC THALASSERY</span>
+        <h2 class="intro-logo">VIJÑANA <span>26</span></h2>
+        <div class="intro-theme">DOOMSDAY</div>
+        <p class="intro-tagline">THE END IS JUST THE BEGINNING.</p>
+      </div>
+    </div>
+
+    <div class="intro-controls">
+      <div class="intro-progress-track" aria-hidden="true">
+        <div class="intro-progress-fill" id="intro-progress-fill"></div>
+      </div>
+      <button type="button" class="intro-skip-btn" id="intro-skip-btn" aria-label="Skip intro sequence">
+        SKIP SEQUENCE <span class="keycap">ESC</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       PRIMARY NAVIGATION & SCROLL PROGRESS INDICATOR
+       ========================================================= -->
+  <header class="site-header" id="site-header">
+    <div class="scroll-progress-bar" id="scroll-progress-bar" aria-hidden="true"></div>
+    <nav class="navbar container" aria-label="Primary navigation">
+      <a href="#home" class="brand-lockup" aria-label="Vijñana 26 Home">
+        <span class="brand-emblem" aria-hidden="true">
+          <svg viewBox="0 0 36 36" width="30" height="30" fill="none">
+            <polygon points="18,2 33,10 33,26 18,34 3,26 3,10" stroke="#F02D32" stroke-width="1.6" fill="#101010"/>
+            <path d="M11 11L18 25L25 11" stroke="#F5F5F5" stroke-width="2.2" stroke-linecap="square"/>
+            <circle cx="18" cy="18" r="2.2" fill="#F02D32"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-title">VIJÑANA <span class="accent">26</span></span>
+          <span class="brand-sub">DOOMSDAY</span>
+        </span>
+      </a>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" class="nav-link active" data-section="home"><span>01</span> HOME</a></li>
+        <li><a href="#about" class="nav-link" data-section="about"><span>02</span> ABOUT</a></li>
+        <li><a href="#events" class="nav-link" data-section="events"><span>03</span> EVENTS</a></li>
+        <li><a href="#legacy" class="nav-link" data-section="legacy"><span>04</span> LEGACY</a></li>
+        <li><a href="#gallery" class="nav-link" data-section="gallery"><span>05</span> GALLERY</a></li>
+        <li><a href="#contact" class="nav-link" data-section="contact"><span>06</span> CONTACT</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="#events" class="nav-cta">ENTER ARENA</a>
+        <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="mobile-drawer" aria-label="Open navigation menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+    <div class="mobile-drawer-inner">
+      <div class="mobile-drawer-header">
+        <span class="mono-tag">SYSTEM // NAVIGATION</span>
+        <button type="button" class="drawer-close" id="drawer-close" aria-label="Close navigation menu">&times;</button>
+      </div>
+      <ul class="mobile-nav-list">
+        <li><a href="#home" class="mobile-nav-link"><span>01</span> HOME</a></li>
+        <li><a href="#about" class="mobile-nav-link"><span>02</span> ABOUT</a></li>
+        <li><a href="#events" class="mobile-nav-link"><span>03</span> EVENTS</a></li>
+        <li><a href="#legacy" class="mobile-nav-link"><span>04</span> LEGACY</a></li>
+        <li><a href="#gallery" class="mobile-nav-link"><span>05</span> GALLERY</a></li>
+        <li><a href="#contact" class="mobile-nav-link"><span>06</span> CONTACT</a></li>
+      </ul>
+      <div class="mobile-drawer-footer">
+        <p class="mono-tag">VIJÑANA 26 – DOOMSDAY</p>
+        <p class="muted-small">Dept. of Computer Science, KBSGC Thalassery</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Right-edge Cinematic Section Indicator -->
+  <aside class="section-rail" aria-label="Section progress indicator">
+    <a href="#home" class="rail-dot active" data-section="home" aria-label="Home section"><span>HOME</span></a>
+    <a href="#about" class="rail-dot" data-section="about" aria-label="About section"><span>ABOUT</span></a>
+    <a href="#events" class="rail-dot" data-section="events" aria-label="Events section"><span>EVENTS</span></a>
+    <a href="#legacy" class="rail-dot" data-section="legacy" aria-label="Legacy section"><span>LEGACY</span></a>
+    <a href="#gallery" class="rail-dot" data-section="gallery" aria-label="Gallery section"><span>GALLERY</span></a>
+    <a href="#contact" class="rail-dot" data-section="contact" aria-label="Contact section"><span>CONTACT</span></a>
+  </aside>
+
+  <main id="main-content">
+    <!-- =========================================================
+         1. HOME SECTION – THE APOCALYPSE BEGINS
+         ========================================================= -->
+    <section id="home" class="hero-section" aria-label="Home - Vijñana 26 Doomsday">
+      <!-- Layered Parallax Apocalypse Stage -->
+      <div class="hero-stage" id="hero-stage" aria-hidden="true">
+        <!-- Layer 1: Background ruined futuristic city & crimson singularity -->
+        <div class="hero-layer layer-city" data-depth="0.12">
+          <img src="assets/images/hero-city.svg" alt="" class="hero-layer-img" id="hero-city-art" />
+        </div>
+
+        <!-- Layer 2: Dark atmospheric storm clouds & volumetric mist -->
+        <div class="hero-layer layer-clouds" data-depth="0.22">
+          <div class="cloud-veil cloud-veil-a"></div>
+          <div class="cloud-veil cloud-veil-b"></div>
+        </div>
+
+        <!-- Layer 3: Glowing red interdimensional energy source in the sky -->
+        <div class="hero-layer layer-singularity" data-depth="0.34">
+          <div class="energy-rift">
+            <div class="rift-core"></div>
+            <div class="rift-ring rift-ring-1"></div>
+            <div class="rift-ring rift-ring-2"></div>
+            <div class="rift-flare"></div>
+          </div>
+        </div>
+
+        <!-- Layer 4: Three.js 3D Particle & Ember Environment -->
+        <canvas id="hero-three-canvas" class="hero-three-canvas"></canvas>
+
+        <!-- Layer 5: Floating metallic debris -->
+        <div class="hero-layer layer-debris" data-depth="0.52">
+          <div class="debris-shard shard-1"></div>
+          <div class="debris-shard shard-2"></div>
+          <div class="debris-shard shard-3"></div>
+          <div class="debris-shard shard-4"></div>
+          <div class="debris-shard shard-5"></div>
+          <div class="debris-shard shard-6"></div>
+        </div>
+
+        <!-- Layer 6: Foreground ruined metallic structures & smoke -->
+        <div class="hero-layer layer-foreground" data-depth="0.72">
+          <svg class="foreground-ruins" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMax slice" fill="none">
+            <path d="M0 900V520L75 560L120 430L185 495L255 680L310 740L390 900H0Z" fill="#050505"/>
+            <path d="M1440 900V460L1355 510L1290 385L1220 470L1145 645L1065 730L980 900H1440Z" fill="#050505"/>
+            <path d="M120 430L138 450L185 495" stroke="#F02D32" stroke-opacity="0.55" stroke-width="2"/>
+            <path d="M1290 385L1270 415L1220 470" stroke="#F02D32" stroke-opacity="0.55" stroke-width="2"/>
+            <path d="M360 900L510 790L620 845L745 775L880 840L1060 900H360Z" fill="#070707"/>
+          </svg>
+          <div class="atmospheric-smoke"></div>
+        </div>
+
+        <div class="hero-scrim"></div>
+      </div>
+
+      <!-- Cinematic HUD Top Status Indicators -->
+      <div class="hero-hud container">
+        <div class="hud-chip">
+          <span class="status-dot pulse" aria-hidden="true"></span>
+          <span>DIMENSIONAL BREACH // ACTIVE</span>
+        </div>
+        <div class="hud-chip">
+          <span>SECTOR: THALASSERY, KERALA</span>
+        </div>
+        <div class="hud-chip hud-chip-right">
+          <span>PROTOCOL: VIJÑANA-26</span>
+        </div>
+      </div>
+
+      <!-- Hero Core Content -->
+      <div class="hero-content container">
+        <p class="hero-presenter gs-hero-reveal">
+          DEPARTMENT OF COMPUTER SCIENCE PRESENTS
+        </p>
+
+        <div class="hero-title-wrap gs-hero-reveal">
+          <h1 class="hero-title glitch-text" data-text="VIJÑANA 26">
+            <span class="title-word">VIJÑANA</span>
+            <span class="title-year">26</span>
+          </h1>
+        </div>
+
+        <div class="hero-theme-bar gs-hero-reveal">
+          <span class="theme-line" aria-hidden="true"></span>
+          <span class="hero-theme">DOOMSDAY</span>
+          <span class="theme-line" aria-hidden="true"></span>
+        </div>
+
+        <p class="hero-tagline gs-hero-reveal">THE END IS JUST THE BEGINNING.</p>
+
+        <p class="hero-description gs-hero-reveal">
+          When worlds collide and the future hangs in balance, a new generation rises to redefine what is possible.
+        </p>
+
+        <div class="hero-actions gs-hero-reveal">
+          <a href="#events" class="btn btn-primary">
+            <span class="btn-glow" aria-hidden="true"></span>
+            <span>EXPLORE THE FEST</span>
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" aria-hidden="true"><path d="M5 12H19M19 12L13 6M19 12L13 18" stroke="currentColor" stroke-width="2"/></svg>
+          </a>
+          <a href="#legacy" class="btn btn-secondary">
+            <span>OUR LEGACY</span>
+          </a>
+        </div>
+
+        <!-- Animated Countdown Placeholder -->
+        <div class="countdown-panel gs-hero-reveal" aria-label="Event countdown placeholder">
+          <div class="countdown-meta">
+            <span class="mono-tag">T-MINUS DOOMSDAY</span>
+            <span class="countdown-note">CONFIGURABLE COUNTDOWN PLACEHOLDER</span>
+          </div>
+          <div class="countdown-grid" id="countdown-grid">
+            <div class="countdown-cell">
+              <span class="countdown-num" id="cd-days">00</span>
+              <span class="countdown-label">DAYS</span>
+            </div>
+            <span class="countdown-sep" aria-hidden="true">:</span>
+            <div class="countdown-cell">
+              <span class="countdown-num" id="cd-hours">00</span>
+              <span class="countdown-label">HOURS</span>
+            </div>
+            <span class="countdown-sep" aria-hidden="true">:</span>
+            <div class="countdown-cell">
+              <span class="countdown-num" id="cd-minutes">00</span>
+              <span class="countdown-label">MINUTES</span>
+            </div>
+            <span class="countdown-sep" aria-hidden="true">:</span>
+            <div class="countdown-cell">
+              <span class="countdown-num" id="cd-seconds">00</span>
+              <span class="countdown-label">SECONDS</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Scroll Indicator -->
+      <a href="#about" class="scroll-indicator" aria-label="Scroll to About section">
+        <span class="scroll-text">SCROLL TO DESCEND</span>
+        <span class="scroll-line" aria-hidden="true">
+          <span class="scroll-beam"></span>
+        </span>
+      </a>
+    </section>
+
+    <!-- =========================================================
+         2. ABOUT SECTION – MORE THAN A FEST
+         ========================================================= -->
+    <section id="about" class="section about-section" aria-labelledby="about-heading">
+      <div class="metallic-divider" aria-hidden="true">
+        <span class="divider-node"></span>
+      </div>
+
+      <div class="container">
+        <div class="section-eyebrow reveal-up">
+          <span class="eyebrow-index">01 // THE ORIGIN</span>
+          <span class="eyebrow-rule" aria-hidden="true"></span>
+        </div>
+
+        <div class="about-split">
+          <!-- Dramatic Visual Artwork Column -->
+          <div class="about-visual reveal-left">
+            <div class="monolith-frame">
+              <img
+                src="assets/images/about-monolith.jpg"
+                alt="Dimensional metallic monolith glowing with crimson energy fractures"
+                class="monolith-img"
+                loading="lazy"
+                width="800"
+                height="1066"
+              />
+              <div class="monolith-overlay" aria-hidden="true"></div>
+              <div class="monolith-hud">
+                <span class="mono-tag">DIMENSION // KERALA-026</span>
+                <span class="monolith-coord">11.7480° N, 75.4890° E</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Editorial Typography Column -->
+          <div class="about-copy reveal-right">
+            <h2 id="about-heading" class="section-title about-title">
+              NOT JUST AN EVENT.<br />
+              <span class="text-crimson">A LEGACY.</span>
+            </h2>
+
+            <div class="about-prose">
+              <p class="lead-paragraph">
+                Vijñana is more than an annual technical celebration. It is a platform where curiosity meets creativity, innovation meets opportunity, and young minds come together to explore the possibilities of technology.
+              </p>
+              <p>
+                Organised by the Department of Computer Science, Kodiyeri Balakrishnan Smaraka Government College, Vijñana brings together students, developers, innovators and technology enthusiasts.
+              </p>
+              <p>
+                Every edition creates new memories, new ideas and new milestones.
+              </p>
+              <p class="emphasis-line">
+                This time, the story enters a new dimension.
+              </p>
+            </div>
+
+            <div class="institution-badge">
+              <span class="badge-label">HOST INSTITUTION</span>
+              <span class="badge-value">Department of Computer Science — Kodiyeri Balakrishnan Smaraka Government College, Thalassery</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Three Identity Blocks -->
+        <div class="identity-grid" role="list" aria-label="Core pillars of Vijñana">
+          <article class="identity-card reveal-up" role="listitem">
+            <div class="identity-num" aria-hidden="true">01</div>
+            <div class="identity-body">
+              <h3 class="identity-title">01 – INNOVATION</h3>
+              <p class="identity-desc">
+                Pushing past convention with bold prototypes, algorithmic thinking, and emerging tech exploration.
+              </p>
+            </div>
+            <span class="card-edge-glow" aria-hidden="true"></span>
+          </article>
+
+          <article class="identity-card reveal-up" role="listitem">
+            <div class="identity-num" aria-hidden="true">02</div>
+            <div class="identity-body">
+              <h3 class="identity-title">02 – COMPETITION</h3>
+              <p class="identity-desc">
+                High-stakes technical and creative arenas forged to test speed, precision, and resilience under pressure.
+              </p>
+            </div>
+            <span class="card-edge-glow" aria-hidden="true"></span>
+          </article>
+
+          <article class="identity-card reveal-up" role="listitem">
+            <div class="identity-num" aria-hidden="true">03</div>
+            <div class="identity-body">
+              <h3 class="identity-title">03 – COMMUNITY</h3>
+              <p class="identity-desc">
+                Uniting coders, designers, gamers, and thinkers across campuses into one enduring collective.
+              </p>
+            </div>
+            <span class="card-edge-glow" aria-hidden="true"></span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         3. EVENTS SECTION – THE BATTLEFIELD
+         ========================================================= -->
+    <section id="events" class="section events-section" aria-labelledby="events-heading">
+      <div class="metallic-divider" aria-hidden="true">
+        <span class="divider-node"></span>
+      </div>
+
+      <div class="container">
+        <div class="section-header-split">
+          <div>
+            <div class="section-eyebrow reveal-up">
+              <span class="eyebrow-index">02 // THE BATTLEFIELD</span>
+              <span class="eyebrow-rule" aria-hidden="true"></span>
+            </div>
+            <h2 id="events-heading" class="section-title reveal-up">
+              CHOOSE YOUR <span class="text-crimson">DESTINY.</span>
+            </h2>
+            <p class="section-subtitle reveal-up">
+              Every challenge is an opportunity. Every participant has a story.
+            </p>
+          </div>
+
+          <div class="config-notice reveal-up" role="note">
+            <span class="status-dot" aria-hidden="true"></span>
+            <div>
+              <strong>UI TEMPLATE MODE:</strong> Sample event data below is configurable in <code>script.js</code>. Registration buttons preview the frontend flow only.
+            </div>
+          </div>
+        </div>
+
+        <!-- Category Filter Controls -->
+        <div class="filter-bar reveal-up" role="tablist" aria-label="Filter events by category">
+          <button type="button" class="filter-btn active" role="tab" aria-selected="true" data-filter="all">ALL ARENAS</button>
+          <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="technical">TECHNICAL</button>
+          <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="workshops">WORKSHOPS</button>
+          <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="gaming">GAMING</button>
+          <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="non-technical">NON-TECHNICAL</button>
+        </div>
+
+        <!-- Dynamic Event Cards Grid (populated from editable EVENTS_DATA in script.js) -->
+        <div class="events-grid" id="events-grid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         4. LEGACY SECTION – THE STORY CONTINUES
+         ========================================================= -->
+    <section id="legacy" class="section legacy-section" aria-labelledby="legacy-heading">
+      <div class="metallic-divider" aria-hidden="true">
+        <span class="divider-node"></span>
+      </div>
+
+      <div class="container">
+        <div class="section-eyebrow reveal-up">
+          <span class="eyebrow-index">03 // DIMENSIONAL ARCHIVE</span>
+          <span class="eyebrow-rule" aria-hidden="true"></span>
+        </div>
+
+        <h2 id="legacy-heading" class="section-title reveal-up">
+          EVERY LEGEND HAS A <span class="text-crimson">BEGINNING.</span>
+        </h2>
+        <p class="section-subtitle reveal-up">
+          Different years. Different stories. One legacy.
+        </p>
+
+        <!-- Animated Cinematic Timeline Progression: 2024 -> 2025 -> 2026 -->
+        <div class="timeline-progression reveal-up" role="navigation" aria-label="Vijñana edition timeline">
+          <div class="timeline-track" aria-hidden="true">
+            <div class="timeline-beam" id="timeline-beam"></div>
+          </div>
+          <button type="button" class="timeline-node active" data-chapter="2024">
+            <span class="node-year">2024</span>
+            <span class="node-label">CHAPTER I // GENESIS</span>
+          </button>
+          <span class="timeline-arrow" aria-hidden="true">&#8594;</span>
+          <button type="button" class="timeline-node" data-chapter="2025">
+            <span class="node-year">2025</span>
+            <span class="node-label">CHAPTER II // EXPANSION</span>
+          </button>
+          <span class="timeline-arrow" aria-hidden="true">&#8594;</span>
+          <button type="button" class="timeline-node" data-chapter="2026">
+            <span class="node-year">2026</span>
+            <span class="node-label">CHAPTER III // DOOMSDAY</span>
+          </button>
+        </div>
+
+        <!-- Legacy Chapters -->
+        <div class="legacy-chapters">
+          <!-- CHAPTER 2024 -->
+          <article class="legacy-chapter active" id="chapter-2024" data-year="2024">
+            <div class="chapter-header">
+              <div class="chapter-bg-year" aria-hidden="true">2024</div>
+              <div class="chapter-meta">
+                <span class="mono-tag">ARCHIVE EDITION 01</span>
+                <h3 class="chapter-title">VIJÑANA 2024</h3>
+                <p class="chapter-desc">
+                  The foundation chapter brought students and developers together across hands-on sessions such as the Flutter developer workshop, intense coding contests, and decryption challenges — forging the creative spirit that defines Vijñana.
+                </p>
+              </div>
+              <button type="button" class="btn-outline-sm expand-chapter-btn" aria-expanded="false" aria-controls="details-2024">
+                <span>EXPAND ARCHIVE DOSSIER</span>
+                <span class="plus-icon" aria-hidden="true">+</span>
+              </button>
+            </div>
+
+            <div class="chapter-expandable" id="details-2024" hidden>
+              <div class="chapter-highlights-grid">
+                <div class="highlight-box">
+                  <span class="mono-tag">KEY SESSIONS</span>
+                  <p>Flutter for Developers workshop, competitive coding contests, and decryption challenges.</p>
+                </div>
+                <div class="highlight-box">
+                  <span class="mono-tag">ARCHIVAL NOTE</span>
+                  <p>Authentic event photographs from the 2024 organising archive should be linked into the placeholder slots below.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="chapter-gallery-strip" aria-label="Vijñana 2024 photograph slots">
+              <button type="button" class="legacy-photo-card" data-lightbox-year="2024" data-lightbox-index="0">
+                <img src="assets/images/gallery/placeholder-2024-01.svg" alt="Vijñana 2024 archival photo placeholder 01" loading="lazy" />
+                <div class="photo-caption">
+                  <span class="mono-tag">2024 // SLOT 01</span>
+                  <span>Opening Ceremony &amp; Stage Moments (Organiser Photo Placeholder)</span>
+                </div>
+              </button>
+              <button type="button" class="legacy-photo-card" data-lightbox-year="2024" data-lightbox-index="1">
+                <img src="assets/images/gallery/placeholder-2024-02.svg" alt="Vijñana 2024 archival photo placeholder 02" loading="lazy" />
+                <div class="photo-caption">
+                  <span class="mono-tag">2024 // SLOT 02</span>
+                  <span>Flutter Workshop &amp; Coding Arena (Organiser Photo Placeholder)</span>
+                </div>
+              </button>
+              <button type="button" class="legacy-photo-card" data-lightbox-year="2024" data-lightbox-index="2">
+                <img src="assets/images/gallery/placeholder-2024-03.svg" alt="Vijñana 2024 archival photo placeholder 03" loading="lazy" />
+                <div class="photo-caption">
+                  <span class="mono-tag">2024 // SLOT 03</span>
+                  <span>Decryption Challenge &amp; Campus Atmosphere (Organiser Photo Placeholder)</span>
+                </div>
+              </button>
+            </div>
+          </article>
+
+          <!-- CHAPTER 2025 -->
+          <article class="legacy-chapter" id="chapter-2025" data-year="2025">
+            <div class="chapter-header">
+              <div class="chapter-bg-year" aria-hidden="true">2025</div>
+              <div class="chapter-meta">
+                <span class="mono-tag">ARCHIVE EDITION 02</span>
+                <h3 class="chapter-title">VIJÑANA 2025</h3>
+                <p class="chapter-desc">
+                  Expanding into a multi-track showcase featuring Machine Learning and Cybersecurity workshops alongside Code Battle, Code in the Dark, Debugging, Unlock the Secret, Quiz Questa, Fingers on Fire, Pixel Perfect, and Virtual Kickoff.
+                </p>
+              </div>
+              <div class="chapter-actions">
+                <a href="https://vijnana25.web.app/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                  <span>EXPLORE VIJÑANA 2025</span>
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" aria-hidden="true"><path d="M7 17L17 7M17 7H9M17 7V15" stroke="currentColor" stroke-width="2"/></svg>
+                </a>
+                <button type="button" class="btn-outline-sm expand-chapter-btn" aria-expanded="false" aria-controls="details-2025">
+                  <span>EXPAND ARCHIVE DOSSIER</span>
+                  <span class="plus-icon" aria-hidden="true">+</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="chapter-expandable" id="details-2025" hidden>
+              <div class="chapter-highlights-grid">
+                <div class="highlight-box">
+                  <span class="mono-tag">COMPETITIONS &amp; WORKSHOPS</span>
+                  <p>Workshops on Machine Learning &amp; Cybersecurity; contests including Code Battle, Debugging, Code in the Dark, Unlock the Secret, Quiz Questa, Fingers on Fire, Pixel Perfect, and Virtual Kickoff.</p>
+                </div>
+                <div class="highlight-box">
+                  <span class="mono-tag">OFFICIAL ARCHIVE</span>
+                  <p>Visit <a href="https://vijnana25.web.app/" target="_blank" rel="noopener noreferrer">vijnana25.web.app</a> to view the live 2025 edition website.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="chapter-gallery-strip" aria-label="Vijñana 2025 photograph slots">
+              <button type="button" class="legacy-photo-card" data-lightbox-year="2025" data-lightbox-index="0">
+                <img src="assets/images/gallery/placeholder-2025-01.svg" alt="Vijñana 2025 archival photo placeholder 01" loading="lazy" />
+                <div class="photo-caption">
+                  <span class="mono-tag">2025 // SLOT 01</span>
+                  <span>ML &amp; Cybersecurity Workshops (Organiser Photo Placeholder)</span>
+                </div>
+              </button>
+              <button type="button" class="legacy-photo-card" data-lightbox-year="2025" data-lightbox-index="1">
+                <img src="assets/images/gallery/placeholder-2025-02.svg" alt="Vijñana 2025 archival photo placeholder 02" loading="lazy" />
+                <div class="photo-caption">
+                  <span class="mono-tag">2025 // SLOT 02</span>
+                  <span>Code Battle &amp; Code in the Dark (Organiser Photo Placeholder)</span>
+                </div>
+              </button>
+              <button type="button" class="legacy-photo-card" data-lightbox-year="2025" data-lightbox-index="2">
+                <img src="assets/images/gallery/placeholder-2025-03.svg" alt="Vijñana 2025 archival photo placeholder 03" loading="lazy" />
+                <div class="photo-caption">
+                  <span class="mono-tag">2025 // SLOT 03</span>
+                  <span>Event Atmosphere &amp; Awards (Organiser Photo Placeholder)</span>
+                </div>
+              </button>
+            </div>
+          </article>
+
+          <!-- CHAPTER 2026 -->
+          <article class="legacy-chapter chapter-future" id="chapter-2026" data-year="2026">
+            <div class="chapter-header">
+              <div class="chapter-bg-year crimson-year" aria-hidden="true">2026</div>
+              <div class="chapter-meta">
+                <span class="mono-tag">NEXT CHAPTER // INCOMING</span>
+                <h3 class="chapter-title">VIJÑANA 2026 – DOOMSDAY</h3>
+                <p class="chapter-desc">
+                  The dimensional convergence begins. Higher stakes, darker frontiers, and a cinematic convergence of code, engineering, gaming, and imagination at Kodiyeri Balakrishnan Smaraka Government College.
+                </p>
+              </div>
+              <a href="#events" class="btn btn-primary btn-sm">
+                <span>ENTER THE 2026 ARENA</span>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         5. GALLERY SECTION – MOMENTS THAT REMAIN
+         ========================================================= -->
+    <section id="gallery" class="section gallery-section" aria-labelledby="gallery-heading">
+      <div class="metallic-divider" aria-hidden="true">
+        <span class="divider-node"></span>
+      </div>
+
+      <div class="container">
+        <div class="section-header-split">
+          <div>
+            <div class="section-eyebrow reveal-up">
+              <span class="eyebrow-index">04 // ARCHIVE VAULT</span>
+              <span class="eyebrow-rule" aria-hidden="true"></span>
+            </div>
+            <h2 id="gallery-heading" class="section-title reveal-up">
+              FRAGMENTS OF THE <span class="text-crimson">PAST.</span>
+            </h2>
+            <p class="section-subtitle reveal-up">
+              Archival slots reserved strictly for genuine organiser photographs from previous editions.
+            </p>
+          </div>
+
+          <div class="filter-bar reveal-up" role="tablist" aria-label="Filter gallery by edition year">
+            <button type="button" class="gallery-filter-btn active" role="tab" aria-selected="true" data-year="all">ALL EDITIONS</button>
+            <button type="button" class="gallery-filter-btn" role="tab" aria-selected="false" data-year="2024">2024</button>
+            <button type="button" class="gallery-filter-btn" role="tab" aria-selected="false" data-year="2025">2025</button>
+          </div>
+        </div>
+
+        <!-- Masonry Grid populated from GALLERY_DATA in script.js -->
+        <div class="masonry-gallery" id="masonry-gallery" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         6. CONTACT & FINAL CINEMATIC CTA
+         ========================================================= -->
+    <section id="contact" class="section contact-section" aria-labelledby="contact-heading">
+      <div class="metallic-divider" aria-hidden="true">
+        <span class="divider-node"></span>
+      </div>
+
+      <div class="container">
+        <div class="section-eyebrow reveal-up">
+          <span class="eyebrow-index">05 // TRANSMISSION UPLINK</span>
+          <span class="eyebrow-rule" aria-hidden="true"></span>
+        </div>
+
+        <h2 id="contact-heading" class="section-title reveal-up">
+          THE NEXT CHAPTER <span class="text-crimson">AWAITS.</span>
+        </h2>
+
+        <div class="contact-grid">
+          <div class="contact-card reveal-up">
+            <span class="mono-tag">ORGANISER</span>
+            <h3>Department of Computer Science</h3>
+            <p>Kodiyeri Balakrishnan Smaraka Government College</p>
+            <p class="muted-line">Thalassery, Kerala, India</p>
+            <a href="https://maps.google.com/?q=Kodiyeri+Balakrishnan+Smaraka+Government+College+Thalassery+Kerala" target="_blank" rel="noopener noreferrer" class="contact-link">
+              <span>VIEW CAMPUS LOCATION</span>
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" aria-hidden="true"><path d="M7 17L17 7M17 7H9M17 7V15" stroke="currentColor" stroke-width="2"/></svg>
+            </a>
+          </div>
+
+          <div class="contact-card reveal-up">
+            <span class="mono-tag">OFFICIAL COMMS (PLACEHOLDER)</span>
+            <h3>Direct Channels</h3>
+            <ul class="comms-list">
+              <li>
+                <span class="comms-label">EMAIL PLACEHOLDER</span>
+                <a href="mailto:vijnana.fest@example.edu.in" class="comms-value">vijnana.fest@example.edu.in</a>
+              </li>
+              <li>
+                <span class="comms-label">COORDINATOR 01 (PLACEHOLDER)</span>
+                <a href="tel:+910000000001" class="comms-value">+91 00000 00001</a>
+              </li>
+              <li>
+                <span class="comms-label">COORDINATOR 02 (PLACEHOLDER)</span>
+                <a href="tel:+910000000002" class="comms-value">+91 00000 00002</a>
+              </li>
+            </ul>
+          </div>
+
+          <div class="contact-card reveal-up">
+            <span class="mono-tag">SOCIAL UPLINK (PLACEHOLDER)</span>
+            <h3>Follow the Signal</h3>
+            <p>Stay tuned for official schedules, rules, and dimensional dispatches from the Department of Computer Science.</p>
+            <div class="social-row">
+              <a href="#contact" class="social-pill" data-placeholder-link="Instagram link placeholder — configure in script.js" aria-label="Instagram placeholder link">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" aria-hidden="true">
+                  <rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.8"/>
+                  <circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.8"/>
+                  <circle cx="17.5" cy="6.5" r="1" fill="currentColor"/>
+                </svg>
+                <span>@vijnana.fest (Placeholder)</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Full-Screen Cinematic Finale CTA -->
+      <div class="finale-cta" role="region" aria-label="Vijñana 26 closing statement">
+        <div class="finale-bg" aria-hidden="true">
+          <img src="assets/images/cta-horizon.svg" alt="" loading="lazy" />
+          <div class="finale-scrim"></div>
+        </div>
+        <div class="finale-content container reveal-up">
+          <p class="mono-tag">FINAL TRANSMISSION</p>
+          <h2 class="finale-heading">
+            THE WORLD MAY END.<br />
+            <span class="text-crimson">THE LEGACY WILL NOT.</span>
+          </h2>
+          <p class="finale-sub">VIJÑANA 26 – DOOMSDAY</p>
+          <div class="finale-actions">
+            <a href="#events" class="btn btn-primary">
+              <span>EXPLORE EVENTS</span>
+            </a>
+            <button type="button" class="btn btn-secondary" id="replay-intro-btn">
+              <span>REPLAY INTRO SEQUENCE</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       FOOTER
+       ========================================================= -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-title">VIJÑANA <span class="accent">26</span> – DOOMSDAY</span>
+        <p>Department of Computer Science, Kodiyeri Balakrishnan Smaraka Government College, Thalassery, Kerala.</p>
+      </div>
+
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#events">Events</a>
+        <a href="#legacy">Legacy</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="footer-social">
+        <a href="#contact" class="icon-btn" aria-label="Instagram placeholder" data-placeholder-link="Instagram link placeholder">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none"><rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.8"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+        </a>
+        <a href="https://vijnana25.web.app/" target="_blank" rel="noopener noreferrer" class="icon-btn" aria-label="Vijñana 2025 Archive">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.8"/><path d="M3 12H21M12 3C14.5 6 14.5 18 12 21C9.5 18 9.5 6 12 3Z" stroke="currentColor" stroke-width="1.5"/></svg>
+        </a>
+        <a href="mailto:vijnana.fest@example.edu.in" class="icon-btn" aria-label="Email placeholder">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none"><rect x="3" y="5" width="18" height="14" rx="2" stroke="currentColor" stroke-width="1.8"/><path d="M3 7L12 13L21 7" stroke="currentColor" stroke-width="1.8"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>VIJÑANA 26 IS NOT JUST ANOTHER TECH FEST. IT IS A LEGACY. THE END IS JUST THE BEGINNING.</span>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       EVENT DETAILS & UI DEMO REGISTRATION MODAL
+       ========================================================= -->
+  <div class="modal-backdrop" id="event-modal" role="dialog" aria-modal="true" aria-labelledby="modal-event-title" hidden>
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" id="modal-close-btn" aria-label="Close modal">&times;</button>
+      <div class="modal-grid">
+        <div class="modal-poster">
+          <img id="modal-event-img" src="" alt="" />
+          <span class="modal-cat-badge" id="modal-event-category"></span>
+        </div>
+        <div class="modal-body">
+          <span class="mono-tag" id="modal-event-code">EVENT DOSSIER</span>
+          <h3 class="modal-title" id="modal-event-title"></h3>
+          <p class="modal-desc" id="modal-event-desc"></p>
+
+          <dl class="modal-meta-list">
+            <div>
+              <dt>DATE PLACEHOLDER</dt>
+              <dd id="modal-event-date"></dd>
+            </div>
+            <div>
+              <dt>VENUE PLACEHOLDER</dt>
+              <dd id="modal-event-venue"></dd>
+            </div>
+            <div>
+              <dt>FORMAT / TEAM</dt>
+              <dd id="modal-event-format"></dd>
+            </div>
+            <div>
+              <dt>PRIZE / STATUS</dt>
+              <dd id="modal-event-status"></dd>
+            </div>
+          </dl>
+
+          <div class="modal-rules">
+            <span class="mono-tag">PROTOCOL GUIDELINES (PLACEHOLDER)</span>
+            <ul id="modal-event-rules"></ul>
+          </div>
+
+          <div class="modal-demo-banner" id="modal-demo-banner" hidden>
+            <strong>FRONTEND DEMONSTRATION ONLY:</strong> Registration forms, databases, and payments are intentionally omitted in this UI template. Replace with your live registration link or handler when deploying.
+          </div>
+
+          <div class="modal-actions">
+            <button type="button" class="btn btn-primary" id="modal-register-btn">
+              <span>REGISTER NOW (DEMO)</span>
+            </button>
+            <button type="button" class="btn btn-secondary" id="modal-dismiss-btn">
+              <span>CLOSE DOSSIER</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       FULL-SCREEN GALLERY LIGHTBOX
+       ========================================================= -->
+  <div class="lightbox-backdrop" id="gallery-lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-caption" hidden>
+    <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Close image viewer">&times;</button>
+    <button type="button" class="lightbox-nav prev" id="lightbox-prev" aria-label="Previous image">&#10094;</button>
+    <figure class="lightbox-stage">
+      <img id="lightbox-img" src="" alt="" />
+      <figcaption class="lightbox-caption" id="lightbox-caption">
+        <span class="mono-tag" id="lightbox-meta"></span>
+        <p id="lightbox-title"></p>
+      </figcaption>
+    </figure>
+    <button type="button" class="lightbox-nav next" id="lightbox-next" aria-label="Next image">&#10095;</button>
+  </div>
+
+  <!-- Toast notification for interactive placeholder actions -->
+  <div class="toast-banner" id="toast-banner" role="status" aria-live="polite" hidden></div>
+
+  <!-- Three.js & GSAP via CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+
+  <!-- Main Application Script -->
+  <script src="script.js" defer></script>
+</body>
+</html>

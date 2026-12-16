@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" fill="none">
+  <defs>
+    <radialGradient id="rift" cx="50%" cy="38%" r="55%">
+      <stop offset="0%" stop-color="#F02D32" stop-opacity="0.85"/>
+      <stop offset="35%" stop-color="#B5121B" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#050505" stop-opacity="1"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="#050505"/>
+  <rect width="1200" height="630" fill="url(#rift)"/>
+  <circle cx="600" cy="240" r="170" stroke="#F02D32" stroke-opacity="0.45" stroke-width="2"/>
+  <circle cx="600" cy="240" r="220" stroke="#C6C6C6" stroke-opacity="0.16" stroke-width="1" stroke-dasharray="10 14"/>
+  <path d="M0 630L180 460L280 510L420 420L600 540L790 430L960 520L1200 410V630H0Z" fill="#080808"/>
+  <text x="600" y="210" text-anchor="middle" fill="#C6C6C6" font-family="sans-serif" font-size="18" letter-spacing="8">DEPARTMENT OF COMPUTER SCIENCE // KBSGC THALASSERY</text>
+  <text x="600" y="335" text-anchor="middle" fill="#F5F5F5" font-family="Impact, sans-serif" font-size="136" letter-spacing="10">VIJÑANA 26</text>
+  <text x="600" y="405" text-anchor="middle" fill="#F02D32" font-family="sans-serif" font-size="40" font-weight="700" letter-spacing="18">DOOMSDAY</text>
+  <text x="600" y="468" text-anchor="middle" fill="#C6C6C6" font-family="sans-serif" font-size="22" letter-spacing="6">THE END IS JUST THE BEGINNING.</text>
+</svg>

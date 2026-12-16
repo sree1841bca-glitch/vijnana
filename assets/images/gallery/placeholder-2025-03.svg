@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <defs>
+    <radialGradient id="g" cx="50%" cy="42%" r="65%">
+      <stop offset="0%" stop-color="#B5121B" stop-opacity="0.28"/>
+      <stop offset="55%" stop-color="#181818" stop-opacity="0.96"/>
+      <stop offset="100%" stop-color="#050505" stop-opacity="1"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#C6C6C6" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="600" fill="#080808"/>
+  <rect width="800" height="600" fill="url(#g)"/>
+  <rect width="800" height="600" fill="url(#grid)"/>
+  <rect x="26" y="26" width="748" height="548" stroke="#252525" stroke-width="1.5"/>
+  <path d="M26 68V26H68M732 26H774V68M26 532V574H68M732 574H774V532" stroke="#F02D32" stroke-width="2.5"/>
+  <circle cx="400" cy="204" r="22" stroke="#F02D32" stroke-opacity="0.55" stroke-width="1.5"/>
+  <path d="M391 204H409M400 195V213" stroke="#C6C6C6" stroke-opacity="0.6" stroke-width="1.5"/>
+  <text x="400" y="268" text-anchor="middle" fill="#F02D32" font-family="monospace" font-size="20" letter-spacing="5">VIJÑANA 2025 // SLOT 03</text>
+  <text x="400" y="314" text-anchor="middle" fill="#F5F5F5" font-family="sans-serif" font-weight="700" font-size="24" letter-spacing="3">VIRTUAL KICKOFF & PIXEL PERFECT</text>
+  <text x="400" y="356" text-anchor="middle" fill="#C6C6C6" fill-opacity="0.72" font-family="monospace" font-size="14" letter-spacing="1.5">[ ARCHIVAL PHOTO PLACEHOLDER — SUPPLY GENUINE PHOTO ]</text>
+</svg>

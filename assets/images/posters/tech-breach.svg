@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1200" fill="none">
+  <defs>
+    <radialGradient id="techGlow" cx="50%" cy="46%" r="55%">
+      <stop offset="0%" stop-color="#F02D32" stop-opacity="0.78"/>
+      <stop offset="35%" stop-color="#B5121B" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#050505" stop-opacity="1"/>
+    </radialGradient>
+    <pattern id="matrix" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" stroke="#C6C6C6" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="900" height="1200" fill="#050505"/>
+  <rect width="900" height="1200" fill="url(#techGlow)"/>
+  <rect width="900" height="1200" fill="url(#matrix)"/>
+  <polygon points="0,1200 0,240 210,320 240,1200" fill="#111113" stroke="#252525" stroke-width="2"/>
+  <polygon points="900,1200 900,200 680,300 650,1200" fill="#111113" stroke="#252525" stroke-width="2"/>
+  <polygon points="450,320 639.2,430.0 639.2,650.0 450,760 260.8,650.0 260.8,430.0" stroke="#F02D32" stroke-opacity="0.65" stroke-width="2"/>
+  <polygon points="450,270 682.2,405.0 682.2,675.0 450,810 217.8,675.0 217.8,405.0" stroke="#F02D32" stroke-opacity="0.4" stroke-width="2" stroke-dasharray="16 10"/>
+  <polygon points="450,210 733.8,375.0 733.8,705.0 450,870 166.2,705.0 166.2,375.0" stroke="#F02D32" stroke-opacity="0.25" stroke-width="2" stroke-dasharray="6 14"/>
+  <circle cx="450" cy="540" r="85" fill="#F02D32" fill-opacity="0.24" stroke="#F5F5F5" stroke-opacity="0.7" stroke-width="2"/>
+  <polygon points="495,505 539,522.6 508.2,553.4" fill="#252525" stroke="#C6C6C6" stroke-opacity="0.45"/>
+  <polygon points="401,680 435,693.6 411.2,717.4" fill="#252525" stroke="#C6C6C6" stroke-opacity="0.45"/>
+  <polygon points="396,217 441,235.0 409.5,266.5" fill="#252525" stroke="#C6C6C6" stroke-opacity="0.45"/>
+  <polygon points="276,202 320,219.6 289.2,250.4" fill="#252525" stroke="#C6C6C6" stroke-opacity="0.45"/>
+  <polygon points="514,439 557,456.2 526.9,486.3" fill="#252525" stroke="#C6C6C6" stroke-opacity="0.45"/>
+  <polygon points="343,556 374,568.4 352.3,590.1" fill="#252525" stroke="#C6C6C6" stroke-opacity="0.45"/>
+  <polygon points="664,929 703,944.6 675.7,971.9" fill="#252525" stroke="#C6C6C6" stroke-opacity="0.45"/>
+  <polygon points="451,403 468,409.8 456.1,421.7" fill="#252525" stroke="#C6C6C6" stroke-opacity="0.45"/>
+  <polygon points="560,246 606,264.4 573.8,296.6" fill="#252525" stroke="#C6C6C6" stroke-opacity="0.45"/>
+  <polygon points="685,485 729,502.6 698.2,533.4" fill="#252525" stroke="#C6C6C6" stroke-opacity="0.45"/>
+  <polygon points="232,701 279,719.8 246.1,752.7" fill="#252525" stroke="#C6C6C6" stroke-opacity="0.45"/>
+  <polygon points="750,512 795,530.0 763.5,561.5" fill="#252525" stroke="#C6C6C6" stroke-opacity="0.45"/>
+  <polygon points="465,856 500,870.0 475.5,894.5" fill="#252525" stroke="#C6C6C6" stroke-opacity="0.45"/>
+  <polygon points="508,365 526,372.2 513.4,384.8" fill="#252525" stroke="#C6C6C6" stroke-opacity="0.45"/>
+  <polygon points="715,358 745,370.0 724.0,391.0" fill="#252525" stroke="#C6C6C6" stroke-opacity="0.45"/>
+  <polygon points="680,713 718,728.2 691.4,754.8" fill="#252525" stroke="#C6C6C6" stroke-opacity="0.45"/>
+  <polygon points="248,803 275,813.8 256.1,832.7" fill="#252525" stroke="#C6C6C6" stroke-opacity="0.45"/>
+  <polygon points="169,654 198,665.6 177.7,685.9" fill="#252525" stroke="#C6C6C6" stroke-opacity="0.45"/>
+</svg>
